@@ -1,0 +1,50 @@
+# ==== HubSpot Optimization Blocklist ====
+# Criado para melhorar performance da Inbox sem quebrar funções essenciais
+# Mantém notificações, som, conversas e WebSockets funcionando
+# Bloqueia apenas rastreamento, pixels, banners e elementos não usados
+
+# --- Analytics pesados ---
+js.hs-analytics.net
+js.hs-banner.com
+js.hscollectedforms.net
+js.hsleadflows.net
+js.hs-scripts.com
+
+# --- Trackers gerais ---
+track.hubspot.com
+track-eu1.hubspot.com
+track.hubspot.de
+api-eu1.hubspot.com
+api.hscollectedforms.net
+
+# --- Pixel de marketing (não usado no inbox) ---
+pixel.hubspot.com
+forms.hubspot.com
+
+# --- Banners, tours, popovers e ajudas ---
+api.hubspot.com/tour/
+api.hubspot.com/banners/
+api.hubspot.com/guidance/
+cdn2.hubspot.net/hubfs/tours/
+cdn2.hubspot.net/hubfs/banners/
+
+# --- Widgets externos que pesam ---
+cdn.hsstatic.net
+cdn2.hubspot.net
+static.hsappstatic.net
+
+# --- Domínios de publicidade HubSpot ---
+ads.hubspot.com
+adservice.hubspot.com
+
+# --- Módulos não usados pela Inbox ---
+integrations.hubspot.com
+resources.hubspot.com
+meetings.hubspot.com
+
+# --- Evita carregamento de formulários e popups ---
+forms.hsforms.com
+forms-na1.hsforms.com
+api.hsforms.com
+
+# ==== Fim ====
