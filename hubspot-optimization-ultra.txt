@@ -1,0 +1,75 @@
+# ==== HubSpot Blocklist — ULTRA AGGRESSIVE ====
+# Foca no DESEMPENHO MÁXIMO. Remove 90% dos serviços HubSpot não essenciais.
+# Mantém apenas o núcleo da Inbox e WebSocket.
+
+# --- Bloqueio completo de Analytics e Forms ---
+*.hsforms.com
+*.hsforms.net
+*.hsleadflows.net
+*.hs-analytics.net
+*.hs-banner.com
+*.hscollectedforms.net
+*.hs-scripts.com
+forms.hsforms.com
+forms.hubspot.com
+api.hsforms.com
+api.hscollectedforms.net
+
+# --- CDN e assets pesados (exceto os essenciais do inbox) ---
+cdn.hsstatic.net
+cdn2.hubspot.net
+static.hsappstatic.net
+cdn.jsdelivr.net/npm/@hubspot
+cdn.hubspot.com
+cdn.hs-content.com
+
+# --- Serviços de UI “não essenciais” ---
+api.hubspot.com/tour/
+api.hubspot.com/banners/
+api.hubspot.com/guidance/
+api.hubspot.com/growth/
+api.hubspot.com/pulse/
+api.hubspot.com/hints/
+api.hubspot.com/alerts/
+api.hubspot.com/internal/
+app.hubspot.com/api/tour
+app.hubspot.com/api/banners
+
+# --- Trackers e pixels ---
+pixel.hubspot.com
+track.hubspot.com
+track-eu1.hubspot.com
+track.hubspot.de
+api.hsappstatic.net/track/*
+api.hubspot.com/track/*
+
+# --- Meeting, Events, Learning center ---
+meetings.hubspot.com
+events.hubspot.com
+learning.hubspot.com
+community.hubspot.com
+knowledge.hubspot.com
+
+# --- Recursos de marketing e CMS ---
+blog.hubspot.com
+content.hubspot.com
+api.hubapi.com/content/*
+app.hubspot.com/content/*
+hubapi.com
+
+# --- Vídeos, assets de mídia e arquivos grandes ---
+video.hubspot.com
+videos.hubspotusercontent00.net
+videos.ctfassets.net
+hubspotusercontent00.net
+hubspotusercontent30.net
+
+# ==== NÚCLEO PRESERVADO ====
+# Não bloquear (mantenha funcionando):
+# inbox.hubspot.com
+# api.hubspot.com/live-messages
+# ws.hubspot.com (WebSocket)
+# api.hubspot.com/conversations
+# api.hubspot.com/agent-status
+
+# ==== FIM ====
